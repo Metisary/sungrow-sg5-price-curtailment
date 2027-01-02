@@ -6,13 +6,12 @@ description: Maintain sungrow-sg5-price-curtailment's GitHub Actions callers and
 # Maintain repository automation
 
 Read [project automation](../../../docs/shared-automation.md), the current workflow and repository instructions before editing.
-Use the [pinned DevKit baseline contract](https://github.com/Artic0din/devkit/blob/546c21be3806b28c2ca71507da160e187626a2a0/docs/reusable-workflows.md) for supported inputs and permissions.
 Home Assistant YAML configuration for guarded Sungrow solar curtailment.
 
 ## Implement
 
 Keep each existing application check, event, runner requirement and protected check context.
-Use read-only permissions and full commit pins with release comments for shared checks, or review-provenance comments for the DevKit baseline.
+Use read-only permissions and full commit pins with release comments.
 Keep Copilot setup, dependency ecosystems and application build commands local.
 Do not enable CodeQL, dependency auto-merge, deployment or production writes unless separately authorised.
 Install requirements_test.txt for the fixture tests.
