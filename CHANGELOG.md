@@ -5,6 +5,10 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 
 ## [Unreleased]
 
+### Removed
+
+- Removed the shared repository baseline workflow, because the DevKit repository that supplied it no longer exists on GitHub.
+
 ### Changed
 
 - Moved the repository baseline to the reviewed DevKit workflow while preserving its required files and check name.
